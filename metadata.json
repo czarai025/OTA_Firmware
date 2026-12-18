@@ -1,0 +1,22 @@
+{
+     "LOCATION": "VADODARA",
+     "REGION": "LN",
+     "VERSION_UPDATE_DTM": "18/12/2026",
+     "TENDER": "123",
+     "MODEL": "ESP32-UE",
+     "COMPANY": "SENSEWELL",
+     "MAKE": "BLANKET_APPLICATION",
+     "GROUP": "AUTONIC_BLANKET",
+     "SERIAL_NUMBER": "ALL",
+     "HARDWARE_VERSION": "V.1.2.0",
+     "FIRMWARE_VERSION": "V.1.2.0",
+     "FIRMWARE_FILE": "app-template.bin",
+     "FIRMWARE_URL": "https://raw.githubusercontent.com/<YOUR_USERNAME>/<YOUR_REPO>/ota_firmware/app-template.bin",
+     "FIRMWARE_SHA256": "<PASTE_LOWERCASE_APP_SHA256_HERE>",
+     "FIRMWARE_FILE_PATH": "/<YOUR_USERNAME>/<YOUR_REPO>/ota_firmware/app-template.bin",
+     "SPIFF_FILE_VERSION": "V.1.3.0",
+     "SPIFF_FILE_FILE": "storage.bin",
+     "SPIFF_FILE_URL": "https://raw.githubusercontent.com/<YOUR_USERNAME>/<YOUR_REPO>/ota_firmware/storage.bin",
+     "SPIFF_FILE_SHA256": "<PASTE_LOWERCASE_SPIFFS_SHA256_OR_ALL>",
+     "SPIFF_FILE_PATH": "/<YOUR_USERNAME>/<YOUR_REPO>/ota_firmware/storage.bin"
+}
