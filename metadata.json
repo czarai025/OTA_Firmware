@@ -7,7 +7,7 @@
   "minimum_bootloader_version": "1.0.0",
   "minimum_ota_library_version": "1.0.0",
   "firmware_size": 1135712,
-  "firmware_sha256": "2a4824754476acfc3f6398833dff9758e645edb8c21eee6f27d1d99f4bda2f47",
+  "firmware_sha256": "f81af39f8fdc857e8795605de69fca35d4bd3247d14b1d9c8aff2a9adc561dee",
   "firmware_url": "https://github.com/czarai025/OTA_Firmware/raw/refs/heads/main/firmware.bin",
   "release_channel": "stable",
   "security_version": 0,
