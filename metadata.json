@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "device_model": "esp32",
+  "device_model": "esp32s3",
   "hardware_revision": "rev_a",
   "firmware_version": "2.0.0",
   "firmware_build": 200,
