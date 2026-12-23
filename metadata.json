@@ -8,7 +8,7 @@
   "minimum_ota_library_version": "1.0.0",
   "firmware_size": 1135712,
   "firmware_sha256": "2a4824754476acfc3f6398833dff9758e645edb8c21eee6f27d1d99f4bda2f47",
-  "firmware_url": "https://raw.githubusercontent.com/hemant0023/SENSEWELL_OTA/refs/heads/ota_firmware/minimal_wifi_firmware.bin",
+  "firmware_url": "https://github.com/czarai025/OTA_Firmware/raw/refs/heads/main/firmware.bin",
   "release_channel": "stable",
   "security_version": 0,
   "release_notes": "firstproj ESP32 network OTA release"
