@@ -1,0 +1,41 @@
+{  
+     "location":"vadodara",
+     "region":"ln",
+     "version_update_dtm": "02/01/2000",
+     "tender":"123",
+     "company": "sensewell",
+     "make": "blanket_application",
+     "group": "autonic_blanket",
+     "serial_number": ["*"],
+     
+     "schema_version": 1,
+     "device_model": "esp32s3",
+     "hardware_revision": "rev_a",
+     "release_channel": "stable",
+
+     
+     "minimum_bootloader_version": "1.0.0",
+     "minimum_ota_library_version": "1.0.0",
+
+
+     "firmware_version": "2.0.0",
+     "firmware_build": 200,
+     "firmware_size": 1135712,
+     "firmware_sha256": "f81af39f8fdc857e8795605de69fca35d4bd3247d14b1d9c8aff2a9adc561dee",
+     "firmware_url": "https://github.com/czarai025/OTA_Firmware/raw/refs/heads/main/quectel.bin",
+     
+
+
+     "spiff_file_version":"1.2.0",
+     "spiff_file_size": 1135712,
+     "spiff_file_sha256": ["*"],
+     "spiff_file_url": "https://raw.githubusercontent.com/hemant0023/sensewell_ota/ota_firmware/storage.bin",
+     
+     
+     "security_version": 0,
+     "release_notes": "firstproj ESP32 network OTA release"
+     
+
+
+
+}
