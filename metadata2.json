@@ -28,7 +28,7 @@
 
      "spiff_file_version":"1.2.0",
      "spiff_file_size": 1135712,
-     "spiff_file_sha256": ["*"],
+     "spiff_file_sha256": "*",
      "spiff_file_url": "https://github.com/czarai025/OTA_Firmware/raw/refs/heads/main/storage.bin",
      
      
