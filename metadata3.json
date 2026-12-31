@@ -70,7 +70,7 @@
      "spiff_file_size": 1135712,
      "spiff_file_sha256": "*",
      "spiff_file_url": "https://github.com/czarai025/OTA_Firmware/raw/refs/heads/main/storage.bin",
-     "storage_update_required":1,
+     "storage_update_required":0,
      
      "security_version": 0,
      "release_notes": "firstproj ESP32 network OTA release"
