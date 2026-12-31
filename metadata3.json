@@ -6,7 +6,7 @@
      "company": "sensewell",
      "make": "blanket_application",
      "group": "autonic_blanket",
-     "serial_number": ["*"],
+     "serial_number": ["sewater_1234","sewater_5678"],
      
      "schema_version": 1,
      "device_model": "esp32s3",
