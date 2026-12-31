@@ -23,14 +23,14 @@
      "firmware_size": 1135712,
      "firmware_sha256": "f81af39f8fdc857e8795605de69fca35d4bd3247d14b1d9c8aff2a9adc561dee",
      "firmware_url": "https://github.com/czarai025/OTA_Firmware/raw/refs/heads/main/app-template.bin",
-     
+     "firmware_update_required":1,
 
 
      "spiff_file_version":"1.2.0",
      "spiff_file_size": 1135712,
      "spiff_file_sha256": "*",
      "spiff_file_url": "https://github.com/czarai025/OTA_Firmware/raw/refs/heads/main/storage.bin",
-     
+     "storage_update_required":1,
      
      "security_version": 0,
      "release_notes": "firstproj ESP32 network OTA release"
@@ -63,14 +63,14 @@
      "firmware_size": 1135712,
      "firmware_sha256": "f81af39f8fdc857e8795605de69fca35d4bd3247d14b1d9c8aff2a9adc561dee",
      "firmware_url": "https://github.com/czarai025/OTA_Firmware/raw/refs/heads/main/quectel.bin",
-     
+     "firmware_update_required":1,
 
 
      "spiff_file_version":"1.2.0",
      "spiff_file_size": 1135712,
      "spiff_file_sha256": "*",
      "spiff_file_url": "https://github.com/czarai025/OTA_Firmware/raw/refs/heads/main/storage.bin",
-     
+     "storage_update_required":1,
      
      "security_version": 0,
      "release_notes": "firstproj ESP32 network OTA release"
